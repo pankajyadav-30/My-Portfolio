@@ -1,0 +1,12 @@
+[
+    {
+        "role": "Summer Reasearch Internship ",
+        "organisation" : "Colorado State University, US",
+        "startDate": "May, 2025",
+        "endDate" : "July,2025",
+        "experience": ["Network Intrusion Detection System(NIDS)","Analysis based on packet-level feature extraction", "Used CIC-IDS-2017 dataset for NIDS Research","Performed packet-level feature extraction to profile network behavior","Detected anomalies and cyberattacks from extracted features"],
+        "imageSrc":"history/csu.png"
+     }
+    
+    
+]

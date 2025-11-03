@@ -1,0 +1,69 @@
+@import "../../vars.css";
+
+.container {
+  position: relative;
+ /* background-color: rgba(12, 12, 12, 0.6);*/
+  border-radius: 15px;
+  padding: 80px 40px;
+  margin: 120px 10%;
+  text-align: center;
+  color: var(--color-text);
+
+ /* ✅ Gradient background: pink → brown → black */
+    background: linear-gradient(135deg, pink, saddlebrown, black);
+    padding: 40px;
+    border-radius: 20px; /* smooth edges */
+
+}
+
+.title {
+  font-size: 35px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.text {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: yellowgreen; /* ✅ Text in blue */
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;  /* text color inside button */
+  background: yellow;  /* ✅ Yellow button */
+  border-radius: 30px;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  background: gold; /* little darker on hover */
+}
+
+/* Mobile view */
+@media screen and (max-width: 830px) {
+  .container {
+    margin: 80px 5%;
+    padding: 50px 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .text {
+    font-size: 18px;
+  }
+
+  .button {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}

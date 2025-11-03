@@ -1,0 +1,29 @@
+[
+    
+    {
+        "title": "Splitify",
+        "imageSrc" : "projects/ProjectA.png",
+        "description":"A project designed to split expenses in a smart, simple, and efficient way",
+        "skills": ["React.js","Next.js", "Tailwind CSS", "Convex", "GeminiAI"],
+        "source": "https://github.com/pankajyadav-30/Splitify",
+        "demo" : "https://splitify-ai-powered.vercel.app/"
+    },
+
+    {
+        "title": "SpamShield",
+        "imageSrc": "projects/ProjectB.png",
+        "description": "A machine learning project to classify SMS and emails as spam or non-spam ",
+        "skills": ["Python", "Scikit-learn","NLP", "Flask","TensorFlow"],
+        "source":"https://github.com/pankajyadav-30/-SpamShield-ML-Email-SMS-Spam-Classifier-",
+        "demo" : "https://m2dq6jvpdmye7znjmhvuqd.streamlit.app/"
+    },
+
+     {
+        "title": "I am Working on this",
+        "imageSrc": "projects/ProjectC.png",
+        "description": "Verified using metadata and QR code checks and Detected via tampering and pattern analysis ",
+        "skills": ["Python", "ELA", "Image Processing","Pattern Recognition"]
+         
+    }
+ 
+]

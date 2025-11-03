@@ -1,0 +1,101 @@
+@import "../../vars.css";
+
+.container {
+  position: relative;
+  border-radius: 15px;
+  margin-top: 100px;
+  margin-left: 10%;
+  margin-right: 10%;
+  padding: 40px;
+  z-index: 1;
+
+  /* background gradient */
+  background: linear-gradient(135deg, pink, saddlebrown, black);
+  border-radius: 20px; /* smooth edges */
+}
+
+.title {
+  color: #522A15;
+  font-size: 35px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.t{
+ -webkit-text-fill-color:  #522A15;
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.educationContent {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.educationRow {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.educationCard {
+  display: flex;              /* side-by-side layout */
+  align-items: center;        /* vertical alignment */
+  gap: 20px;                  /* spacing between icon and text */
+  flex: 1;
+  padding: 20px 30px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0px 0px 15px rgba(138, 43, 226, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.educationCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 0px 25px rgba(138, 43, 226, 0.8);
+}
+
+.eduIcon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+}
+
+.eduText h3 {
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.eduText p {
+  color: #ccc;
+  font-size: 18px;
+}
+
+.highlight {
+  color: yellowgreen;
+  font-weight: 700;
+  font-size: 20px; /* slightly bigger */
+  text-decoration: none; /* no underline */
+}
+
+/* Responsive */
+@media screen and (max-width: 830px) {
+  .educationRow {
+    flex-direction: column;
+  }
+
+  .educationCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .eduIcon {
+    margin-bottom: 10px;
+  }
+}

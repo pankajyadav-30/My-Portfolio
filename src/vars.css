@@ -1,0 +1,12 @@
+:root {
+    
+    --color-text: rgb(225, 238, 130);
+    --color-primary: #576cbc;
+    --color-secondary: #19376d;
+    --color-dark: #0b2447;
+    --color-bg : #4152d;
+    overflow-x: hidden;
+    /* position: relative; */
+    /* left: 11.1vw; */
+    --font-roboto: "Roboto";
+} 

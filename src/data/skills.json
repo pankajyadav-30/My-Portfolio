@@ -1,0 +1,41 @@
+[
+    {
+        "title": "C/C++",
+        "imageSrc":"skills/C++.png"
+    },
+    
+    {
+        "title": "HTML",
+        "imageSrc": "skills/html.png"
+    },
+
+    {
+        "title": "CSS",
+        "imageSrc": "skills/css.png"
+    },
+
+    {
+        "title": "React.js",
+        "imageSrc": "skills/react.png"
+    },
+    
+     {
+        "title": "Next.js",
+        "imageSrc": "skills/next.png"
+    },
+
+    {
+        "title": "SQL",
+        "imageSrc": "skills/SQL.png"
+    },
+
+      {
+        "title": "Machine Learning",
+        "imageSrc": "skills/ML.png"
+    },
+    
+    {
+        "title": "Python",
+        "imageSrc": "skills/python.png"
+    }
+]
