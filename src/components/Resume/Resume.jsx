@@ -9,7 +9,7 @@ export const Resume = () => {
         You can view my resume directly on Google Drive by clicking the link below:
       </p>
       <a
-        href="https://drive.google.com/file/d/1JxAaYAoPA5EWrbmp-aLP78j5ZmyQ_xq_/view?usp=drive_link"  
+        href="https://drive.google.com/file/d/1u9OLLxlz82mIbVNSezYWL5lhDQpvUarv/view?usp=sharing"  
         target="_blank"
         rel="noopener noreferrer"
         className={styles.button}
